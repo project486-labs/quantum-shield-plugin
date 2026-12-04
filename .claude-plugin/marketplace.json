@@ -1,0 +1,15 @@
+{
+  "name": "project486",
+  "description": "PROJECT486 Labs plugins: Quantum Shield post-quantum readiness (SCAN → FIX → VERIFY).",
+  "owner": {
+    "name": "PROJECT486 Labs",
+    "url": "https://project486.org"
+  },
+  "plugins": [
+    {
+      "name": "quantum-shield",
+      "source": "./",
+      "description": "Post-quantum readiness: find RSA/ECC and weak TLS that quantum computers can break, get reviewable fixes, verify. SCAN → FIX → VERIFY."
+    }
+  ]
+}

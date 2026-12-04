@@ -1,0 +1,24 @@
+{
+  "name": "quantum-shield",
+  "version": "0.2.0",
+  "description": "Post-quantum readiness for your code and servers: find RSA/ECC and weak TLS that quantum computers can break, get reviewable fixes (hybrid ML-KEM TLS, ML-DSA), and verify the result. SCAN → FIX → VERIFY.",
+  "author": {
+    "name": "PROJECT486 Labs",
+    "url": "https://project486.org"
+  },
+  "homepage": "https://project486.org/shield",
+  "repository": "https://github.com/project486-labs/quantum-shield-plugin",
+  "license": "Apache-2.0",
+  "privacyPolicyUrl": "https://project486.org/shield/privacy",
+  "keywords": [
+    "post-quantum",
+    "pqc",
+    "cryptography",
+    "security",
+    "tls",
+    "ml-kem",
+    "ml-dsa",
+    "cbom",
+    "mcp"
+  ]
+}

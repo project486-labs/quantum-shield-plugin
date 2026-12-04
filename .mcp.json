@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "quantum-shield": {
+      "type": "http",
+      "url": "https://project486.org/shield/mcp"
+    }
+  }
+}

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Quantum Shield">
+  <rect width="128" height="128" rx="28" fill="#0b0f17"/>
+  <path d="M64 16 L102 30 V60 C102 84 86 102 64 112 C42 102 26 84 26 60 V30 Z" fill="none" stroke="#7dd3fc" stroke-width="6" stroke-linejoin="round"/>
+  <g fill="#7dd3fc">
+    <circle cx="48" cy="48" r="4"/><circle cx="64" cy="48" r="4"/><circle cx="80" cy="48" r="4"/>
+    <circle cx="48" cy="64" r="4"/><circle cx="64" cy="64" r="5.5" fill="#f0abfc"/><circle cx="80" cy="64" r="4"/>
+    <circle cx="56" cy="80" r="4"/><circle cx="72" cy="80" r="4"/>
+  </g>
+  <g stroke="#7dd3fc" stroke-width="2" opacity=".55">
+    <line x1="48" y1="48" x2="64" y2="64"/><line x1="80" y1="48" x2="64" y2="64"/><line x1="48" y1="64" x2="64" y2="64"/>
+    <line x1="80" y1="64" x2="64" y2="64"/><line x1="56" y1="80" x2="64" y2="64"/><line x1="72" y1="80" x2="64" y2="64"/>
+    <line x1="64" y1="48" x2="64" y2="64"/>
+  </g>
+</svg>
