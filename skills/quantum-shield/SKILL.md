@@ -1,6 +1,6 @@
 ---
 name: quantum-shield
-description: Check websites, servers, code and dependencies for cryptography that quantum computers can break (RSA, ECC, classical TLS key exchange) or that is already weak (SHA-1, MD5, 3DES, TLS 1.0/1.1), and plan or apply post-quantum fixes (hybrid X25519MLKEM768 TLS, ML-KEM, ML-DSA, SLH-DSA). Use for "is my site quantum-safe", PQC migration, CBOM, NIST 2030/2035 deadlines.
+description: Check public websites and package versions for cryptography that quantum computers can break (RSA, ECC, classical TLS key exchange) or that is already weak (SHA-1, MD5, 3DES, TLS 1.0/1.1), and guide post-quantum fixes (hybrid X25519MLKEM768 TLS, ML-KEM, ML-DSA, SLH-DSA). Use for "is my site quantum-safe", PQC migration, NIST 2030/2035 deadlines.
 when-to-use: The user asks about post-quantum / quantum-safe readiness, PQC migration, harvest-now-decrypt-later risk, TLS key exchange, RSA/ECDSA/Ed25519 usage, a cryptographic bill of materials (CBOM), or CNSA 2.0 / NIST IR 8547 timelines.
 user-invocable: true
 argument-hint: "[website or project folder]"
